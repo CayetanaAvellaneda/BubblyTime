@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 40" width="64" height="40" role="img" aria-labelledby="mcTitle">
+  <title id="mcTitle">Mastercard</title>
+  <defs>
+    <style> .a{fill:#ff5f00}.b{fill:#eb001b}.c{fill:#f79e1b}</style>
+  </defs>
+  <rect width="64" height="40" rx="6" fill="#fff"/>
+  <g transform="translate(8,4)">
+    <circle class="b" cx="12" cy="16" r="12"/>
+    <circle class="a" cx="28" cy="16" r="12"/>
+    <path class="c" d="M20 16a12 12 0 0 0-8-3.6 12 12 0 0 0 0 7.2 12 12 0 0 0 8-3.6z"/>
+  </g>
+</svg>

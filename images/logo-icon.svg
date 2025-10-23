@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- BubblyTime icon: compact square icon with cup + pearls -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-labelledby="title">
+  <title id="title">BubblyTime icon</title>
+  <defs>
+    <linearGradient id="gi1" x1="0" x2="1">
+      <stop offset="0" stop-color="#FF9CCF"/>
+      <stop offset="1" stop-color="#7C5CFF"/>
+    </linearGradient>
+    <linearGradient id="gi2" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#FFF6FB"/>
+      <stop offset="1" stop-color="#FFEAF6"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="120" height="120" rx="18" fill="#fff" />
+  <g transform="translate(12,8)">
+    <rect x="0" y="28" width="96" height="76" rx="16" fill="url(#gi2)" stroke="#F4E6FF" stroke-width="1.5" />
+    <rect x="40" y="2" width="10" height="42" rx="3" fill="#FF80BF" transform="rotate(8 40 2)" />
+    <circle cx="24" cy="92" r="8" fill="#000" opacity="0.9"/>
+    <circle cx="48" cy="98" r="8" fill="#000" opacity="0.9"/>
+  </g>
+</svg>

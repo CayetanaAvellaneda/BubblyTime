@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BubblyTime - Tienda de Bubble Tea</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="logo">
+  <!-- replaced inline icon with generated SVG logo -->
+  <img src="images/logo-icon.svg" alt="BubblyTime" class="header-logo" width="180" height="56" onerror="this.style.display='none'">
+        <span class="logo-text">BubblyTime</span>
+      </div>
+      <nav id="nav" class="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#sabores">Sabores</a>
+        <a href="#promos">Promos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="menu-btn" aria-label="Abrir menú" aria-controls="nav" aria-expanded="false" onclick="toggleMenu(this)">☰</button>
+    </div>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="container">
+      <div class="hero-text">
+        <h1>¡El sabor más divertido del día!</h1>
+        <p>Disfrutá nuestros bubble teas llenos de color, sabor y buena vibra 💜</p>
+        <a href="#sabores" class="btn">Ordená ahora</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="sabores" class="sabores">
+    <div class="container">
+      <h2>Sabores Destacados</h2>
+      <div class="cards">
+        <div class="card">
+          <picture>
+            <source srcset="images/taro.tea.webp" type="image/webp">
+            <img src="images/taro.svg" alt="Taro" width="400" height="300" loading="lazy">
+          </picture>
+          <h3>Taro</h3>
+          <p>Dulce y suave, con un color violeta irresistible.</p>
+        </div>
+        <div class="card">
+          <picture>
+            <source srcset="images/matcha.tea.avif" type="image/webp">
+            <img src="images/matcha.svg" alt="Matcha" width="400" height="300" loading="lazy">
+          </picture>
+          <h3>Matcha</h3>
+          <p>El clásico verde japonés que nunca falla.</p>
+        </div>
+        <div class="card">
+          <picture>
+            <source srcset="images/tea.frutilla.avif" type="image/webp">
+            <img src="images/frutilla.svg" alt="Frutilla" width="400" height="300" loading="lazy">
+          </picture>
+          <h3>Frutilla</h3>
+          <p>Refrescante, frutal y perfecto para el verano.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="promos" class="promos">
+    <div class="container">
+      <div class="promo-card">
+        <div class="promo-left">
+          <h2>Promociones</h2>
+          <p class="promo-main">🎉 2x1 — Martes en bubble tea clásico</p>
+          <p class="promo-bank">Descuentos adicionales con: <span class="bank-badges">
+            <img src="images/mastercard.svg" alt="Mastercard" width="48" height="30">
+          </span></p>
+        </div>
+        <div class="promo-cta">
+          <a href="#contacto" class="btn">Aprovechá</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <div class="container">
+      <h2>Contacto</h2>
+      <form>
+        <input type="text" placeholder="Tu nombre" required />
+        <input type="email" placeholder="Tu correo" required />
+        <textarea placeholder="Tu mensaje"></textarea>
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-left">
+  <!-- store logo (SVG) -->
+  <img src="images/logo-icon.svg" alt="BubblyTime logo" class="store-logo" width="72" height="72" onerror="this.style.display='none'">
+        <div class="store-info">
+          <p class="store-address">Av. Siempre Viva 742, Ciudad (ejemplo)</p>
+          <p><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Av.+Siempre+Viva+742" target="_blank" rel="noopener">Ver en el mapa</a></p>
+        </div>
+      </div>
+      <div class="footer-right">
+        <p>© 2024 BubblyTime | Todos los derechos reservados Cayetana Avellaneda</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
